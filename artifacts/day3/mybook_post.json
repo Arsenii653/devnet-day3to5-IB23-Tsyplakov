@@ -1,0 +1,15 @@
+{
+  "api_key_sha256": "76137079fd857761622a93f427ff16e00a841f904fc8350a114746c6e350f3f7",
+  "request": {
+    "author": "Arseniy Tsyplakov",
+    "id": 5027,
+    "isbn": "978-27c525bedb",
+    "title": "My DevNet Book c525bedb"
+  },
+  "response": {
+    "author": "Arseniy Tsyplakov",
+    "id": 5027,
+    "title": "My DevNet Book c525bedb"
+  },
+  "status_code": 200
+}

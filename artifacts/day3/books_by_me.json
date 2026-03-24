@@ -1,0 +1,36 @@
+{
+  "count": 5,
+  "items": [
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 5027,
+      "isbn": "978-27c525bedb",
+      "title": "My DevNet Book c525bedb"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11400,
+      "isbn": "978-0-634-40662-1",
+      "title": "Compatible regional product [c525bedb]"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11401,
+      "isbn": "978-0-679-70348-8",
+      "title": "Progressive grid-enabled synergy [c525bedb]"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11402,
+      "isbn": "978-1-9792-5460-1",
+      "title": "Extended radical customer loyalty [c525bedb]"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11403,
+      "isbn": "978-0-914632-23-8",
+      "title": "Universal human-resource access [c525bedb]"
+    }
+  ],
+  "status_code": 200
+}

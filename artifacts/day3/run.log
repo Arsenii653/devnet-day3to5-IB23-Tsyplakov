@@ -1,0 +1,5 @@
+2026-03-24T13:13:22.035669+00:00Z GET /books before: status=200 count=5
+2026-03-24T13:13:22.069803+00:00Z GET /books sorted+isbn: status=200 count=5
+2026-03-24T13:13:22.074144+00:00Z POST /loginViaBasic OK (api key received)
+2026-03-24T13:13:22.080692+00:00Z POST /books mybook: status=200 id=5027
+2026-03-24T13:13:24.074238+00:00Z GET /books?author=me: status=200 count=5

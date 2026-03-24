@@ -1,0 +1,45 @@
+{
+  "added_fail": 0,
+  "added_ok": 100,
+  "api_key_sha256": "76137079fd857761622a93f427ff16e00a841f904fc8350a114746c6e350f3f7",
+  "author_used": "Arseniy Tsyplakov",
+  "count_requested": 100,
+  "generated_utc": "2026-03-24T13:13:24.074268+00:00",
+  "id_range": [
+    11400,
+    11499
+  ],
+  "sample_books": [
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11400,
+      "isbn": "978-0-634-40662-1",
+      "title": "Compatible regional product [c525bedb]"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11401,
+      "isbn": "978-0-679-70348-8",
+      "title": "Progressive grid-enabled synergy [c525bedb]"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11402,
+      "isbn": "978-1-9792-5460-1",
+      "title": "Extended radical customer loyalty [c525bedb]"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11403,
+      "isbn": "978-0-914632-23-8",
+      "title": "Universal human-resource access [c525bedb]"
+    },
+    {
+      "author": "Arseniy Tsyplakov",
+      "id": 11404,
+      "isbn": "978-0-319-63346-5",
+      "title": "Phased optimal frame [c525bedb]"
+    }
+  ],
+  "tag": "c525bedb"
+}
